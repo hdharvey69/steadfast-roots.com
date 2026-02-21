@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>{{ title }}</h1>
+      <p>Safe-by-default scanner with quarantine-first cleanup workflow.</p>
+    </header>
+
+    <main>
+      <section class="grid">
+        {% for page in pages %}
+        <article class="card">
+          <h2>{{ page }}</h2>
+          <p>Skeleton view ready for implementation.</p>
+          <button disabled>Coming soon</button>
+        </article>
+        {% endfor %}
+      </section>
+
+      <section class="status">
+        <h2>System status</h2>
+        <p id="health">Checking API health...</p>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

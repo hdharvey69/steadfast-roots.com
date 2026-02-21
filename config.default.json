@@ -1,0 +1,29 @@
+{
+  "scan_roots": {
+    "local": ["C:\\\\", "D:\\\\"],
+    "nas": ["\\\\\\\\NAS_NAME_OR_IP\\\\SHARE1", "\\\\\\\\NAS_NAME_OR_IP\\\\SHARE2"]
+  },
+  "quarantine_root": "D:\\\\Quarantine_StorageAudit",
+  "golden_folders": [
+    "D:\\\\Media",
+    "D:\\\\Photos",
+    "\\\\\\\\NAS_NAME_OR_IP\\\\Photos",
+    "\\\\\\\\NAS_NAME_OR_IP\\\\Backups"
+  ],
+  "exclusions": [
+    "$RECYCLE.BIN",
+    "System Volume Information",
+    "Windows",
+    "Program Files",
+    "Program Files (x86)",
+    "node_modules",
+    ".git",
+    "build",
+    "dist",
+    "Plex Media Server\\\\Cache",
+    "Package Cache"
+  ],
+  "bind_host": "127.0.0.1",
+  "bind_port": 8000,
+  "dry_run_default": true
+}
